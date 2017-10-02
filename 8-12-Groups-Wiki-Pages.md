@@ -1,1 +1,0 @@
-# These pages are dedicated to recording course content and belt tasks for children in the 8-12 classes
