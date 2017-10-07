@@ -1,3 +1,5 @@
+[Print This Page](https://github.com/tralee-coder-dojo/class-content/wiki/Yellow-Belt)
+
 A generic white belt is achieved by attending five Coder dojo sessions in a term. The following lists the tasks that have to be completed to obtain yellow belts, and green belts higher belt levels will be added in following terms.
 
 **Scratch**
