@@ -2,12 +2,13 @@
 ## Course content
 [Open classroom course](https://openclassrooms.com/courses/learn-the-basics-of-javascript)
 ## Course code example
+### First hour (teaching basics)
 ```html
 <!DOCTYPE html>
 <html>
 
 <head>
-    <title>Roller Coaster</title>
+    <title>Cookies</title>
 </head>
 
 <body>
@@ -31,4 +32,28 @@
 
 </html>
 ```
+### Second hour (challenge solution)
+```html
+<!DOCTYPE html>
+<html>
 
+<head>
+    <title>Challenge</title>
+</head>
+
+<body>
+    <script>
+        var myNumber = Number(prompt("Enter a number"));
+        myNumber = myNumber * 100;
+        console.log(myNumber);
+        if (myNumber > 500) {
+            console.log("My number is greater than 500");
+        }
+        for (var counter = 0; counter < 30; counter++) {
+            console.log(counter);
+        }
+    </script>
+</body>
+
+</html>
+```
