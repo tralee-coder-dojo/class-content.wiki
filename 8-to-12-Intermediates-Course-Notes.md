@@ -57,3 +57,51 @@
 
 </html>
 ```
+# Week 2 (13/11/2017)
+## Course content
+Simple cookie clicker from A to Z (Dojo Clicker) as a progressive approach (coding alongside them).
+## Final Code
+All files should be in the same folder
+### index.html
+```html
+<!DOCTYPE html>
+<html>
+	<head>
+		<title>Dojo Clicker</title>
+		<meta charset="utf-8" />
+		<link rel="stylesheet" href="style.css" />
+	</head>
+	<body>
+		<h1>Dojo Clicker</h1>
+		<div id="cookie"></div>
+		<p id="score">Score: 0</p>
+		
+		<script src="game.js"></script>
+	</body>
+</html>
+```
+### style.css
+```css
+#cookie {
+	width: 200px;
+	height: 200px;
+	background-color: purple;
+}
+```
+### game.js
+```js
+var score = 0;
+var scoreElement = document.getElementById("score");
+var cookieElement = document.getElementById("cookie");
+
+function clickCookie() {
+	score = score + 1; //same as score++;
+	scoreElement.textContent = "Score: " + score;
+	var number1 = Math.floor((Math.random() * 255) + 0);
+	var number2 = Math.floor((Math.random() * 255) + 0);
+	var number3 = Math.floor((Math.random() * 255) + 0);
+	cookieElement.style.backgroundColor = "rgb(" + number1 + "," + number2 + "," + number3 + ")";
+}
+
+cookieElement.addEventListener("click", clickCookie)
+```
