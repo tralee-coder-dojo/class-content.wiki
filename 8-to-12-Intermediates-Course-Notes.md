@@ -105,3 +105,79 @@ function clickCookie() {
 
 cookieElement.addEventListener("click", clickCookie)
 ```
+# Week 3 (17/11/2017)
+## Course content
+Started a new project "Raining blocks"
+## Code Working at the end of the lesson
+### index.html
+```html
+<!DOCTYPE html>
+<html>
+	<head>
+		<title>Raining Blocks</title>
+		<meta charset="utf-8" />
+		<link rel="stylesheet" href="style.css" />
+	</head>
+	<body>
+		<h1>Raining Blocks</h1>
+		<div id="block-container"></div>
+		
+		<script src="game.js"></script>
+	</body>
+</html>
+```
+### style.css
+```css
+#block-container {
+	width: 500px;
+	height: 500px;
+	background-color: gray;
+	position: relative;
+	overflow: hidden;
+}
+```
+### game.js
+```javascript
+var blockContainerElement = document.getElementById("block-container"); // Gets the container html element
+var blocks = []; // Creates an empty blocks array
+var counter = 0; // Sets a counter variable to 0 (to have a different id for each block)
+
+function createBlock() {
+	counter++; // Increases the counter to have a different id
+	var newBlock = document.createElement("div"); // Creates a new div html element
+	var yPosition = -20; // Sets the yPosition of the block to -20
+
+	newBlock.style.backgroundColor = "red"; // Changes the background color to red
+	newBlock.style.width = "20px"; // Sets the width of the block
+	newBlock.style.height = "20px"; // Sets the height of the block
+	newBlock.style.position = "absolute"; // Sets the position policy the block should use (so we can move it around)
+	newBlock.style.top = "-20px"; // Move the block html element -20px from the top of the blocks container
+	newBlock.style.left = "100px"; // Move the block html element 100px from the left of the blocks container
+	newBlock.id = "block-" + counter; // Sets a unique id to the block so that we can find it in fall()
+
+	blockContainerElement.appendChild(newBlock); // Adds the element to the blocks container
+	
+	var blockObject = {id: newBlock.id, yPosition: yPosition}; // Creates a block object to keep track of the position and the id of the block
+	blocks.push(blockObject); // Adds the block object to the blocks array
+}
+
+function fall() {
+	for (var i = blocks.length - 1; i >= 0; i--) { // Traverse the blocks array from the end to the start
+		var blockObject = blocks[i]; // Gets the block object at the index i
+		var blockElement = document.getElementById(blockObject.id); // Get the block html element on the web page associated with the block object
+
+		blockObject.yPosition++; // Makes the block fall of 1px
+
+		if (blockObject.yPosition >= 500) { // if the complete block goes out of the container
+			blockContainerElement.removeChild(blockElement); // remove the block html element
+			blocks.splice(i, 1); // remove the block object from the array
+		} else {
+			blockElement.style.top = blockObject.yPosition + "px"; // change the position of the block html element 
+		}
+	}	
+}
+
+setInterval(fall, 1); // executes fall every ms (1000 refresh per second)
+
+setInterval(createBlock, 500);  // executes createBlock every 500 ms (twice per second)
+```
