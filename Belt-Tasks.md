@@ -1,21 +1,21 @@
 This page is for maintaining the belt tasks across all age groups
 
-[[Scratch]]
+[[Scratch]] *Yellow to Black belt*
 
-[[Unity]]
+[[Unity]] *Yellow to Black belt*
 
-[[JavaScript]]
+[[JavaScript]] *Yellow to Black belt*
 
 ***
 
-[[White Belt]]
+[[White Belt]] *All Disciplines* 
 
-[[Yellow Belt]]
+[[Yellow Belt]] *All Disciplines* 
 
-[[Green Belt]]
+[[Green Belt]] *All Disciplines* 
 
-[[Blue Belt]]
+[[Blue Belt]] *All Disciplines* 
 
-[[Brown Belt]]
+[[Brown Belt]] *All Disciplines* 
 
-[[Black Belt]]
+[[Black Belt]] *All Disciplines* 
