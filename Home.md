@@ -1,6 +1,6 @@
 **Current Term Content** 
 
-| [[*Younger Group (8 - 12 years)*)|8 to 12 Group Wiki]] | [[*Older Group (13 - 18 years)*|13 to 18 Group Wiki]] |
+| [[*Younger Group 8 - 12 years*|8 to 12 Group Wiki]]    | [[*Older Group 13 - 18 years*|13 to 18 Group Wiki]]   |
 | ------------------------------------------------------ | ----------------------------------------------------- |
 | [[8 to 12 Beginners Course Notes]]                     | [[2018 Spring 13 to 18 Intermediate Course Notes]]    |
 | [[2018 Spring 8 to 12 White Belt Course Notes]]        |                                                       |
