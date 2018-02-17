@@ -62,22 +62,25 @@ completed.
 \
 **Simple Javascript**
 
-- Be able to create a variable and explain what it does
+* Be able to create a variable and explain what it does
 ```javascript
 var cookies;
 ```
-- Be able to display something in the console (`F12` or `Ctrl+Shift+I` for developer tools)
+
+* Be able to display something in the console (`F12` or `Ctrl+Shift+I` for developer tools)
 ```javascript
 var cookies = 10;
 console.log(cookies);
 ```
-- Be able to change the value of the variable and display it
+
+* Be able to change the value of the variable and display it
 ```javascript
 var cookies = 10;
 cookies = 12;
 console.log(cookies);
 ```
-- Be able to create an if statement (with else) and describe it
+
+* Be able to create an if statement (with else) and describe it
 ```javascript
 var cookies = 10; // Change this value
 if (cookies > 10) { 
@@ -86,7 +89,8 @@ if (cookies > 10) {
     console.log("You have less than 12 cookies");
 }
 ```
-- Be able to create a while or a for loop
+
+* Be able to create a while or a for loop
 ```javascript
 var counter;
 while (counter < 30) {
@@ -113,3 +117,6 @@ switch(cookies) {
         break
 }
 ```
+
+* Social Good – Help at least one other student to complete a task you have previously
+completed.
