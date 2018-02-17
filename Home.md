@@ -12,4 +12,4 @@ Belt Task Lists \
 [[Belt Tasks]]\
 \
 Previous classes content/Content Archive \
-[[2017 Autumn Term 8 to 12 Intermediates Course Notes]] \
+[[2017 Autumn Term 8 to 12 Intermediates Course Notes]] 
