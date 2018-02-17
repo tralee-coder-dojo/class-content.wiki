@@ -4,7 +4,7 @@ This page is for maintaining the belt tasks across all age groups
 
 [[Unity]] *Yellow and Green belt*
 
-[[JavaScript]] *Yellow to Black belt*
+[[JavaScript]] *Yellow and Green belt*
 
 ***
 
