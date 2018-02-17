@@ -102,7 +102,7 @@ for (var counter = 0; counter < 60; counter++) {
     console.log(counter);
 }
 ```
-- Be able to find how to use a switch case online (and explain it)
+* Be able to find how to use a switch case online (and explain it)
 ```javascript
 var cookies = 10;
 switch(cookies) {
