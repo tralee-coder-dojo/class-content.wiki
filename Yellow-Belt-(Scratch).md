@@ -1,3 +1,6 @@
+[Print This Page](https://gitprint.com/tralee-coder-dojo/class-content/wiki/Yellow-Belt-(Scratch))
+
+
 A yellow belt should be achievable for those who have attended previous Coder Dojo Scratch sessions or for those who can self-learn in Scratch after being introduced to it at the coming Coder Dojo term.
 
 Yellow Belt Task List Goal: Understanding the basics of Scratch and creation of a basic project
