@@ -3,7 +3,7 @@ Free form wiki content that can be edited and maintained by Volunteers. \
 \
 Format is in Markdown (or you can select another format with the 'Edit Mode' option above). \
 \
-Current Term Content \
+**Current Term Content** 
 
 | *Younger Group (8 - 12 years)*                     | *Older Group (13 - 18 years)*                       |
 | -------------------------------------------------- | --------------------------------------------------- |
@@ -12,7 +12,7 @@ Current Term Content \
 | [[2018 Spring 8 to 12 Intermediate Course Notes]]  |                                                     |
 
 \
-Belt Task Lists \
+**Belt Task Lists** \
 [[Belt Tasks]]\
 \
 Previous classes content/Content Archive \
