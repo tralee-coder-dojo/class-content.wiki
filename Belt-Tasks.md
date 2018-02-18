@@ -12,7 +12,6 @@ This page is for maintaining the belt tasks across all age groups
 |                                                   | [[Black Belt]] *All Disciplines*                           |
 
 \
-\
 #Inactive Topics
 
 | By Topic                                          | By Colour                                                  |
