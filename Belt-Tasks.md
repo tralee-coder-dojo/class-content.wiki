@@ -1,6 +1,6 @@
 This page is for maintaining the belt tasks across all age groups
 
-#Active Topics
+##Active Topics
 
 | By Topic                                          | By Colour                                                  |
 | ------------------------------------------------- | ---------------------------------------------------------- |
@@ -12,7 +12,7 @@ This page is for maintaining the belt tasks across all age groups
 |                                                   | [[Black Belt]] *All Disciplines*                           |
 
 \
-#Inactive Topics
+##Inactive Topics
 
 | By Topic                                          | By Colour                                                  |
 | ------------------------------------------------- | ---------------------------------------------------------- |
