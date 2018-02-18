@@ -2,7 +2,6 @@ A generic white belt is achieved by attending five Coder dojo sessions in a term
 
 [[Scratch|Yellow Belt (Scratch)]]
 
-
 [[Unity|Yellow Belt (Unity)]]
 
 [[Javascript|Yellow Belt (Javascript)]]
