@@ -1,4 +1,4 @@
-**Current Term Content** 
+**Current Term/Active Content** 
 
 | Younger Group 8 - 12 years                             | Older Group 13 - 18 years                             |
 | ------------------------------------------------------ | ----------------------------------------------------- |
@@ -15,5 +15,5 @@ Free form wiki content that can be edited and maintained by Volunteers. \
 \
 Format is in Markdown (or you can select another format with the 'Edit Mode' option above). \
 \
-Previous classes content/Content Archive \
+Previous classes content/inactive content archive \
 [[2017 Autumn Term 8 to 12 Intermediates Course Notes]] 
