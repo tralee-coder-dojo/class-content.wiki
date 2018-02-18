@@ -11,9 +11,10 @@ This page is for maintaining the belt tasks across all age groups
 |                                                   | [[Brown Belt]] *All Disciplines*                           |
 |                                                   | [[Black Belt]] *All Disciplines*                           |
 
-
-
+\
+\
 #Inactive Topics
+
 | By Topic                                          | By Colour                                                  |
 | ------------------------------------------------- | ---------------------------------------------------------- |
 |                                                   |                                                            |
