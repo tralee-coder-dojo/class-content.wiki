@@ -1,5 +1,7 @@
 [Print This Page](https://gitprint.com/tralee-coder-dojo/class-content/wiki/Yellow-Belt-(Scratch)) &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Scratch Green Belt|Green Belt (Scratch)]]&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Belt Tasks]]
 
+A generic white belt is achieved by attending five Coder dojo sessions in a term. The following lists the tasks that have to be completed to obtain yellow belts, and green belts higher belt levels will be added in following terms.
+
 A yellow belt should be achievable for those who have attended previous Coder Dojo Scratch sessions or for those who can self-learn in Scratch after being introduced to it at the coming Coder Dojo term.
 
 Yellow Belt Task List Goal: Understanding the basics of Scratch and creation of a basic project
