@@ -6,5 +6,5 @@
 
 [[Brown Belt|Brown Belt (HTML)]]
 
-Black Belt
+[[Black Belt|Black Belt (HTML)]]
 
