@@ -1,7 +1,7 @@
 [[Belt Tasks]]
 \
 \
-[[Yellow|Mobile Apps (Google App Inv)]]
+[[Yellow|Yellow Belt (Google App Inv)]]
 
 Green
 
