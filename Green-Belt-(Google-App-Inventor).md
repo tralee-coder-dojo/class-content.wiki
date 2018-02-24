@@ -1,4 +1,4 @@
-[Print This Page](https://gitprint.com/tralee-coder-dojo/class-content/wiki/Yellow-Belt-(Scratch)) &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Blue Belt|Blue Belt (Google App Inventor)]]&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Belt Tasks]]
+[Print This Page](https://gitprint.com/tralee-coder-dojo/class-content/wiki/Green-Belt-(Google-App-Inventor)) &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Yellow Belt|Yellow Belt (Google App Inventor)]]&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Blue Belt|Blue Belt (Google App Inventor)]]&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Belt Tasks]]
 
 Install eclipse and the android SDK package on your computer
 
