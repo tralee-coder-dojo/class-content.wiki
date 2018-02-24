@@ -3,10 +3,10 @@
 \
 [[Yellow|Yellow Belt (Google App Inventor)]]
 
-Green
+[[Green|Green Belt (Google App Inventor)]]
 
-Blue
+[[Blue|Blue Belt (Google App Inventor)]]
 
-Brown 
+[[Brown|Brown Belt (Google App Inventor)]]
 
-Black
+[[Black|Black Belt (Google App Inventor)]]
