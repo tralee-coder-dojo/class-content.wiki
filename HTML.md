@@ -1,6 +1,6 @@
 [[Yellow Belt|Yellow Belt (HTML)]]
 
-Green Belt
+[[Green Belt|Green Belt (HTML)]]
 
 Blue Belt
 
