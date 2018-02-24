@@ -2,14 +2,14 @@ This page is for maintaining the belt tasks across all age groups
 
 **Active Topics**
 
-| By Topic                                          | By Colour                                                  |
-| ------------------------------------------------- | ---------------------------------------------------------- |
-| [[Scratch]]                                       | [[White Belt]]                                             |
-| [[Unity]]                                         | [[Yellow Belt]] *All Disciplines*                          |
-| [[JavaScript]]                                    | [[Green Belt]] *All Disciplines*                           |
-| [[HTML]]                                          | [[Blue Belt]] *All Disciplines*                            |
-|                                                   | [[Brown Belt]] *All Disciplines*                           |
-|                                                   | [[Black Belt]] *All Disciplines*                           |
+| By Topic                          | By Colour                               | Additional                   |
+| ----------------------------------| --------------------------------------- | ---------------------------- |
+| [[Scratch]]                       | [[White Belt]]                          | [[Red Belt]] *Volunteering*  |
+| [[Unity]]                         | [[Yellow Belt]] *All Disciplines*       |                              |
+| [[JavaScript]]                    | [[Green Belt]] *All Disciplines*        |                              |
+| [[HTML]]                          | [[Blue Belt]] *All Disciplines*         |                              |
+|                                   | [[Brown Belt]] *All Disciplines*        |                              |
+|                                   | [[Black Belt]] *All Disciplines*        |                              |
 
 \
 **Inactive Topics**
