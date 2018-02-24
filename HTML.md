@@ -1,4 +1,4 @@
-Yellow Belt
+[[Yellow Belt|Yellow Belt (HTML)]]
 
 Green Belt
 
