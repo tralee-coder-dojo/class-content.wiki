@@ -6,6 +6,7 @@ The white belt is not specific to any programming language and acts as a foundat
 
 test for blank line 1
 test for blank line 2
+test for blank line 3
 
 
 
