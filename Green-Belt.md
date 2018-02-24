@@ -4,3 +4,7 @@
 [[Unity|Green Belt (Unity)]]
 
 [[Javascript|Green Belt (Javascript)]]
+
+**Inactive Topics**
+
+[[Google App Inventor|Green Belt (Google App Inventor)]]
