@@ -4,7 +4,7 @@
 
 [[Blue Belt|Blue Belt (HTML)]]
 
-Brown Belt
+[[Brown Belt|Brown Belt (HTML)]]
 
 Black Belt
 
