@@ -7,3 +7,5 @@
 **Inactive Topics**
 
 [[Google App Inventor|Blue Belt (Google App Inventor)]]
+
+[[Core Programming|Blue Belt (Core Programming)]]
