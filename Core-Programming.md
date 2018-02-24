@@ -2,7 +2,7 @@
 
 [[Yellow Belt|Yellow Belt (Core Programming)]]
 
-[[Green Belt|Yellow Belt (Green Programming)]]
+[[Green Belt|Green Belt (Core Programming)]]
 
 [[Blue Belt|Blue Belt (Core Programming)]]
 
