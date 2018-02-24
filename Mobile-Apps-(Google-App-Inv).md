@@ -1,7 +1,7 @@
 [[Belt Tasks]]
 \
 \
-[[Yellow|Yellow Belt (Google App Inv)]]
+[[Yellow|Yellow Belt (Google App Inventor)]]
 
 Green
 
