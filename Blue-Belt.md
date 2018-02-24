@@ -1,5 +1,7 @@
 [[Green Belt]]&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Brown Belt]]&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [[Belt Tasks]]
 
+[[Javascript|Blue Belt (Javascript)]]
+
 [[HTML|Blue Belt (HTML)]]
 
 **Inactive Topics**
