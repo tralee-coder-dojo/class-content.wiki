@@ -2,7 +2,7 @@
 
 [[Green Belt|Green Belt (HTML)]]
 
-Blue Belt
+[[Blue Belt|Blue Belt (HTML)]]
 
 Brown Belt
 
