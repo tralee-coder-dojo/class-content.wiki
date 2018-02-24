@@ -4,9 +4,9 @@ Yellow Belt Task List Goal: Understanding the basics of HTML and its content str
 
 Must first have a white belt 
 
-* Understand HTML structure(<html><head><title><body><h1..><p>) 
+* Understand HTML structure(`<html><head><title><body><h1..><p>`) 
 
-* Understand advanced tags and attributes (<img><a><ul>) 
+* Understand advanced tags and attributes (`<img><a><ul>`) 
 
 * Understand inline CSS 
 
