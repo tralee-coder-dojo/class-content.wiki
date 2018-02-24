@@ -5,6 +5,6 @@
 
 [[Blue Belt|Blue Belt (Javascript)]]
 
-Brown Belt
+[[Brown Belt|Brown Belt (Javascript)]]
 
 Black Belt
