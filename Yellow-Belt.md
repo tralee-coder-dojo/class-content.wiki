@@ -10,3 +10,7 @@ A generic white belt is achieved by attending five Coder dojo sessions in a term
 
 [[HTML|Yellow Belt (HTML)]]
 
+
+**Inactive Topics**
+
+[[Google App Inventor|Yellow Belt (Google App Inventor)]]
