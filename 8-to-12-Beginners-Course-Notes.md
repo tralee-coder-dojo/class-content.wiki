@@ -26,7 +26,7 @@ Embedding youtube video, \
 
 
 # Week 4 (Scratch)
-Monkey Game
+Monkey Game, https://github.com/tralee-coder-dojo/class-content/blob/master/groups/8-12/beginners/monkey_game%20(1).sb
 
 # Week 5 (Belt Presentation)
 The last week is belt presentation, during this week students automatically receive their white belt if they have attended the previous 4 classes in this term. The first hour of this class is usually used as a general workshop if students have any questions around the content covered in the previous three weeks. The second hour is belt presentation, and explaining what will happen next term.
