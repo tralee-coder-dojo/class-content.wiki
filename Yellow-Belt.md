@@ -6,3 +6,5 @@ A generic white belt is achieved by attending five Coder dojo sessions in a term
 
 [[Javascript|Yellow Belt (Javascript)]]
 
+[[HTML|Yellow Belt (HTML)]]
+
