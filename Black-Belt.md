@@ -1,12 +1,12 @@
 [[Brown Belt]]&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [[Belt Tasks]]
 
-Scratch
+[[Scratch|Black Belt (Scratch)]]
 
 Unity
 
 [[Javascript|Black Belt (Javascript)]]
 
-HTML
+[[HTML|Black Belt (HTML)]]
 
 
 
