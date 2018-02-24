@@ -1,0 +1,1 @@
+The red belt is available to any student that completes active volunteering in another class for five complete sessions. These sessions must be marked by a class leader before and after the session completes.
