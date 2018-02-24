@@ -4,7 +4,7 @@ Scratch
 
 Unity
 
-Javascript
+[[Javascript|Black Belt (Javascript)]]
 
 HTML
 
