@@ -7,4 +7,4 @@
 
 [[Brown Belt|Brown Belt (Javascript)]]
 
-Black Belt
+[[Black Belt|Black Belt (Javascript)]]
