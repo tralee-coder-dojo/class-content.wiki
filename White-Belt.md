@@ -4,9 +4,6 @@ The white belt is not specific to any programming language and acts as a foundat
 
 [[Yellow Belt Tasks Lists|Yellow Belt]]
 
-test for blank line 1
-test for blank line 2
-test for blank line 3
 
 
 
