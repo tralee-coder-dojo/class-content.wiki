@@ -1,4 +1,4 @@
-[Print This Page](https://gitprint.com/tralee-coder-dojo/class-content/wiki/Brown-Belt-(Google App Inventor)) &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Google App Inventor Black Belt|Green Belt (Scratch)]]&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Belt Tasks]]
+[Print This Page](https://gitprint.com/tralee-coder-dojo/class-content/wiki/Brown-Belt-(Google-App-Inventor)) &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Google App Inventor Black Belt|Green Belt (Scratch)]]&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Belt Tasks]]
 
 
 * Create an android application that uses both text entry boxes and buttons.
