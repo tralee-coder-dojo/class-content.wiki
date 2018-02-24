@@ -3,7 +3,7 @@
 
 [[Green Belt|Green Belt (Javascript)]]
 
-Blue Belt
+[[Blue Belt|Blue Belt (Javascript)]]
 
 Brown Belt
 
