@@ -1,4 +1,4 @@
-[Print This Page](https://gitprint.com/tralee-coder-dojo/class-content/wiki/Green-Belt-(HTML))&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Yellow Belt (HTML)|Yellow Belt (HTML)]]&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Belt Tasks]]
+[Print This Page](https://gitprint.com/tralee-coder-dojo/class-content/wiki/Green-Belt-(HTML))&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Yellow Belt (HTML)|Yellow Belt (HTML)]]&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Blue Belt (HTML)|Blue Belt (HTML)]]&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Belt Tasks]]
 
 
 To better construct and organize a site and to introduce javascript for
