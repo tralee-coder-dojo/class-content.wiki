@@ -6,7 +6,12 @@ All the applications that will be used over the term should be installed during 
 [Example of link to source code](https://github.com/tralee-coder-dojo/class-content/blob/master/groups/8-12/beginners/example-source.txt)
 
 # Week 2 (Scratch)
-
+Introduction to Scratch (https://scratch.mit.edu/projects/editor/) - flash player must be enabled. Basic introduction, screen areas, \
+how blocks work, \
+block colour coding, \
+moving items on the stage, \
+editing/importing images, \
+recording/editing audio
 
 # Week 3 (HTML)
 
