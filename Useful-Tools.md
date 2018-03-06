@@ -1,4 +1,4 @@
-To print a page from a Git Hub Wiki use:
+To print a page from a GitHub Wiki use:
 [Git Print](https://gitprint.com)
 
 Notepad ++ : https://notepad-plus-plus.org/download/
