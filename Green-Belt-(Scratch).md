@@ -1,4 +1,4 @@
-[Print This Page](https://gitprint.com/tralee-coder-dojo/class-content/wiki/Green-Belt-(Scratch))&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Yellow Belt|Yellow Belt (Scratch)]]&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Blue Belt|Blue Belt (Scratch)]]&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Belt Tasks]]
+[[Yellow Belt (Scratch)]]&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Blue Belt (Scratch)]]&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Belt Tasks]]
 
 Create a basic project using Scratch 2.0
 
