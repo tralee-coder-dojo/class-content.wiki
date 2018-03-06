@@ -1,4 +1,4 @@
-[Print This Page](https://gitprint.com/tralee-coder-dojo/class-content/wiki/Yellow-Belt-(Scratch)) &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Scratch Green Belt|Green Belt (Scratch)]]&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Belt Tasks]]
+[[Scratch Green Belt|Green Belt (Scratch)]]&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Belt Tasks]]
 
 A generic white belt is achieved by attending five Coder dojo sessions in a term. The following lists the tasks that have to be completed to obtain yellow belts, and green belts higher belt levels will be added in following terms.
 
@@ -6,31 +6,31 @@ A yellow belt should be achievable for those who have attended previous Coder Do
 
 Yellow Belt Task List Goal: Understanding the basics of Scratch and creation of a basic project
 
-* Open Scratch on your computer
+* Open Scratch on your computer
 
-* Edit the picture of Scratch the cat to make him look different
+* Edit the picture of Scratch the cat to make him look different
 
-* Record a sound and play it back
+* Record a sound and play it back
 
-* Drag blocks from the left to the middle and make them ‘Stick’ together?
+* Drag blocks from the left to the middle and make them ‘Stick’ together?
 
-* Save your work (project) and open it again
+* Save your work (project) and open it again
 
-* Make Scratch say something when you click on him
+* Make Scratch say something when you click on him
 
-* Change Scratch to a different picture
+* Change Scratch to a different picture
 
-* Make a Scratch move
+* Make a Scratch move
 
-* Use a loop block to enhance your animation
+* Use a loop block to enhance your animation
 
-* Use your own drawings in a Scratch animation
+* Use your own drawings in a Scratch animation
 
-* Check if you have hit something
+* Check if you have hit something
 
-* Use variables in your animation
+* Use variables in your animation
 
-* Use broadcasts
+* Use broadcasts
 
-* Social Good – Help at least one other student to complete a task you have previously
+* Social Good – Help at least one other student to complete a task you have previously
 completed.
