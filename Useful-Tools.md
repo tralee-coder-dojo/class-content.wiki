@@ -5,6 +5,10 @@ Notepad ++ : https://notepad-plus-plus.org/download/
 
 Sublime Text: https://www.sublimetext.com/
 
+Visual Studio Code: https://code.visualstudio.com/
+
+Atom: https://atom.io/
+
 Scratch: https://scratch.mit.edu/projects/editor/
 
 
