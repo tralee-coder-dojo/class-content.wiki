@@ -3,11 +3,14 @@
 \
 [[Scratch|Black Belt (Scratch)]]
 
-Unity
+[[Unity|Black Belt (Unity)]]
 
 [[Javascript|Black Belt (Javascript)]]
 
 [[HTML|Black Belt (HTML)]]
 
+**Inactive Topics**
 
+[[Google App Inventor|Black Belt (Google App Inventor)]]
 
+[[Core Programming|Black Belt (Core Programming)]]
