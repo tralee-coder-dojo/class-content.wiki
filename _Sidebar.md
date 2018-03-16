@@ -13,3 +13,13 @@
 [[Yellow-Belt-(Javascript)]]
 [[Yellow-Belt-(Scratch)]]
 [[Yellow-Belt-(Unity)]]
+
+[[Red-Belt]]
+
+[[Green-Belt]]
+[[Green-Belt-(Core-Programming)]]
+[[Green-Belt-(Google-App-Inventor)]]
+[[Green-Belt-(HTML)]]
+[[Green-Belt-(Javascript)]]
+[[Green-Belt-(Scratch)]]
+[[Green-Belt-(Unity)]]
