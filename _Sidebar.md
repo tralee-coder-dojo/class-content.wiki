@@ -23,3 +23,9 @@
 [[Green-Belt-(Javascript)]]
 [[Green-Belt-(Scratch)]]
 [[Green-Belt-(Unity)]]
+
+[[Blue-Belt]]
+[[Blue-Belt-(Core-Programming)]]
+[[Blue-Belt-(Google-App-Inventor)]]
+[[Blue-Belt-(HTML)]]
+[[Blue-Belt-(Javascript)]]
