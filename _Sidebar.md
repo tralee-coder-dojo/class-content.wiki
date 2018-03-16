@@ -6,3 +6,10 @@
 
 [[Belt Tasks]]
 [[White-Belt]]
+[[Yellow-Belt]]
+[[Yellow-Belt-(Core-Programming)]]
+[[Yellow-Belt-(Google-App-Inventor)]]
+[[Yellow-Belt-(HTML)]]
+[[Yellow-Belt-(Javascript)]]
+[[Yellow-Belt-(Scratch)]]
+[[Yellow-Belt-(Unity)]]
