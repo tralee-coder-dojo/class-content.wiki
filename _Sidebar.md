@@ -29,3 +29,8 @@
 [[Blue-Belt-(Google-App-Inventor)]]
 [[Blue-Belt-(HTML)]]
 [[Blue-Belt-(Javascript)]]
+
+[[Brown-Belt]]
+[[Brown-Belt-(Google-App-Inventor)]]
+[[Brown-Belt-(HTML)]]
+[[Brown-Belt-(Javascript)]]
