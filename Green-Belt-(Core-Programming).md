@@ -1,4 +1,3 @@
-[Print This Page](https://gitprint.com/tralee-coder-dojo/class-content/wiki/Green-Belt-(Core-Programming))&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Yellow Belt|Yellow Belt (Core Programming)]]&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Blue Belt|Blue Belt (Core Programming)]]&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Belt Tasks]]
 
  Open and save a file using either eclipse or netbeans
 

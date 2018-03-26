@@ -1,4 +1,3 @@
-[Print This Page](https://gitprint.com/tralee-coder-dojo/class-content/wiki/Yellow-Belt-(Unity)) &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Unity Green Belt|Green Belt (Unity)]]&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Belt Tasks]]
 
 
 Yellow Belt Task List Goal: Goal to gain a basic comprehension and implement basics of UNITY

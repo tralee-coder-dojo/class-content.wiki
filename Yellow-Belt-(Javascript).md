@@ -1,4 +1,3 @@
-[Print This Page](https://gitprint.com/tralee-coder-dojo/class-content/wiki/Yellow-Belt-(Javascript))
 
 
 * Be able to create a variable and explain what it does

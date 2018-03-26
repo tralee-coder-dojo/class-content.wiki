@@ -1,4 +1,3 @@
-[Print This Page](https://gitprint.com/tralee-coder-dojo/class-content/wiki/Blue-Belt-(Google-App-Inventor)) &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Green Belt|Green Belt (Google App Inventor)]]&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Brown Belt|Brown Belt (Google App Inventor)]]&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Belt Tasks]]
 
 * Add a splash screen to an application
 
